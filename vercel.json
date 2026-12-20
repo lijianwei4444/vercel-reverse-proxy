@@ -1,5 +1,6 @@
 {
   "rewrites": [
+    { "source": "/api/proxy/:host/:path*", "destination": "/api/proxy?host=:host&path=:path*" },
     { "source": "/proxy/:match/:url*", "destination": "https://:match/:url*" },
     { "source": "/httpproxy/:match/:url*", "destination": "http://:match/:url*" }
   ]
